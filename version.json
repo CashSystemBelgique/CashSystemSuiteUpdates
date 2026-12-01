@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.132",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.132/CashSystem-Suite-Setup.exe",
-    "sha256":  "C3394CC22D6A873E7CB07E33278952D18353BC83AA5314E8C633A9C7CACB3423",
-    "notes":  "CashDro : bouton Descendre en cassette dans le backoffice, vidages et descentes en cassette repris dans l\u0027historique du monnayeur",
+    "version":  "1.4.133",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.133/CashSystem-Suite-Setup.exe",
+    "sha256":  "F575CE5371245DEEE2BCA60BAC00CDC47A89FC6B60FC1A1EB51A9317738D5BE6",
+    "notes":  "Backoffice Monnayeur : decaissement de gestion de la machine (montant, sortie, historique), sans vente",
     "date":  "2026-12-01",
     "mandatory":  false
 }
