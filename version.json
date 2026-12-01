@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.130",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.130/CashSystem-Suite-Setup.exe",
-    "sha256":  "2D46CE2D564E8AACF8F7B5A212045C2A6CBEEAF42C6E698F33187ECF08A119D2",
-    "notes":  "Mise a jour 1.4.130",
-    "date":  "2026-11-28",
+    "version":  "1.4.131",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.131/CashSystem-Suite-Setup.exe",
+    "sha256":  "3982E88498E8C0E1FE3711840E3AB9F26F1E0A57AF6FB4410FE8B93F8FFBBEF6",
+    "notes":  "Monnayeur du backoffice : vue CashDro (niveaux, remplissage) et bouton Decaissement",
+    "date":  "2026-12-01",
     "mandatory":  false
 }
