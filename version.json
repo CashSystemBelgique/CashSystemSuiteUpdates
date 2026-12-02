@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.134",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.134/CashSystem-Suite-Setup.exe",
-    "sha256":  "8656C549E42D21D3F24777F7190D3EBA9D73CC2EA82827BF67C4197EC4455A8E",
-    "notes":  "CashDro : la descente en cassette reste dans la Suite (plus de fenetre a part)",
-    "date":  "2026-12-01",
+    "version":  "1.4.136",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.136/CashSystem-Suite-Setup.exe",
+    "sha256":  "BD0D0667EFA110739DB31ACE844F7F9C130D0AA5B01AC2CDA21638172230F79E",
+    "notes":  "Ardoises : remise au moment du reglement. Pages de gestion : nouvel habillage. Terminal Worldline : pont livre avec la Suite.",
+    "date":  "2026-12-02",
     "mandatory":  false
 }
