@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.136",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.136/CashSystem-Suite-Setup.exe",
-    "sha256":  "BD0D0667EFA110739DB31ACE844F7F9C130D0AA5B01AC2CDA21638172230F79E",
-    "notes":  "Ardoises : remise au moment du reglement. Pages de gestion : nouvel habillage. Terminal Worldline : pont livre avec la Suite.",
-    "date":  "2026-12-02",
+    "version":  "1.4.137",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.137/CashSystem-Suite-Setup.exe",
+    "sha256":  "0217AFE6564EAC55E746825F54EEBE5367A9D24672C0E0652A9B16C151E88506",
+    "notes":  "Balance integree des caisses tout-en-un lue par la Suite. Ecran client : le detail de la commande reste affiche pendant le paiement.",
+    "date":  "2026-12-17",
     "mandatory":  false
 }
