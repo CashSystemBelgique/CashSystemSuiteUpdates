@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.138",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.138/CashSystem-Suite-Setup.exe",
-    "sha256":  "FECF483D309924DBAE24EFE35BB6CE7452B23D291F1DE363A2BF97764953C042",
-    "notes":  "Facture d\u0027ardoise complete meme si des articles vendus ont ete supprimes du catalogue",
+    "version":  "1.4.139",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.139/CashSystem-Suite-Setup.exe",
+    "sha256":  "452EF53773817EB26FB21E5FDF9460DF41FD039306B0E33FAA500AC08AD89CF3",
+    "notes":  "Facture d\u0027ardoise : les anciennes ventes purgees sont reprises d\u0027apres le detail de l\u0027ardoise",
     "date":  "2026-12-19",
     "mandatory":  false
 }
