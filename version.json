@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.137",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.137/CashSystem-Suite-Setup.exe",
-    "sha256":  "0217AFE6564EAC55E746825F54EEBE5367A9D24672C0E0652A9B16C151E88506",
-    "notes":  "Balance integree des caisses tout-en-un lue par la Suite. Ecran client : le detail de la commande reste affiche pendant le paiement.",
-    "date":  "2026-12-17",
+    "version":  "1.4.138",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.138/CashSystem-Suite-Setup.exe",
+    "sha256":  "FECF483D309924DBAE24EFE35BB6CE7452B23D291F1DE363A2BF97764953C042",
+    "notes":  "Facture d\u0027ardoise complete meme si des articles vendus ont ete supprimes du catalogue",
+    "date":  "2026-12-19",
     "mandatory":  false
 }
