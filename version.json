@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.139",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.139/CashSystem-Suite-Setup.exe",
-    "sha256":  "452EF53773817EB26FB21E5FDF9460DF41FD039306B0E33FAA500AC08AD89CF3",
-    "notes":  "Facture d\u0027ardoise : les anciennes ventes purgees sont reprises d\u0027apres le detail de l\u0027ardoise",
-    "date":  "2026-12-19",
+    "version":  "1.4.140",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.140/CashSystem-Suite-Setup.exe",
+    "sha256":  "41A860B1DD8809D15E08D2CBCFF4E56DC124E7FF66C553DB3D555607BF0A86C6",
+    "notes":  "Mise a jour 1.4.140",
+    "date":  "2026-12-21",
     "mandatory":  false
 }
