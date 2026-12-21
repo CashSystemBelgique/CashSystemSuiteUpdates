@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.140",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.140/CashSystem-Suite-Setup.exe",
-    "sha256":  "41A860B1DD8809D15E08D2CBCFF4E56DC124E7FF66C553DB3D555607BF0A86C6",
-    "notes":  "Mise a jour 1.4.140",
+    "version":  "1.4.141",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.141/CashSystem-Suite-Setup.exe",
+    "sha256":  "46352B88A8916E901584EF884A3F9C0A6B1E029FEAE674FB445504DD1A66CB2B",
+    "notes":  "Mise a jour 1.4.141",
     "date":  "2026-12-21",
     "mandatory":  false
 }
