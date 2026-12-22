@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.143",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.143/CashSystem-Suite-Setup.exe",
-    "sha256":  "1C7CDCDA19337DCFDEDF389A109FB5BBDFD4B78B93796A1AA23DDB0EDCE70A91",
-    "notes":  "Mise a jour 1.4.143",
+    "version":  "1.4.144",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.144/CashSystem-Suite-Setup.exe",
+    "sha256":  "9512EBB4BC915A240752D3B5DDE5E84F4E5970710A962BA612C80162F878BF45",
+    "notes":  "Check-in / check-out obligatoire des employes (reglage dans Parametres societe, desactive par defaut) : ticket de service au depart, et la cloture automatique attend le depart de la derniere personne en service.",
     "date":  "2026-12-22",
     "mandatory":  false
 }
