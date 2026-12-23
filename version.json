@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.145",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.145/CashSystem-Suite-Setup.exe",
-    "sha256":  "9F0A0F2D940761084EC6FA5FE0CE8A2D159A69479285A05E9F13CAA8D078CAC9",
-    "notes":  "Check-in / check-out obligatoire plus clair : le clavier de code s\u0027ouvre tout seul quand personne n\u0027est en service, et l\u0027ecran demande clairement le code pour terminer.",
-    "date":  "2026-12-22",
+    "version":  "1.4.146",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.146/CashSystem-Suite-Setup.exe",
+    "sha256":  "312F6E9E2EA6FBCA933B2CE575403CFC57743ABAF5B9D8D74CBADDA45857C839",
+    "notes":  "Borne de prix : la page s\u0027affiche de nouveau sur les scanners muraux",
+    "date":  "2026-12-23",
     "mandatory":  false
 }
