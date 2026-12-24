@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.146",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.146/CashSystem-Suite-Setup.exe",
-    "sha256":  "312F6E9E2EA6FBCA933B2CE575403CFC57743ABAF5B9D8D74CBADDA45857C839",
-    "notes":  "Borne de prix : la page s\u0027affiche de nouveau sur les scanners muraux",
-    "date":  "2026-12-23",
+    "version":  "1.4.147",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.147/CashSystem-Suite-Setup.exe",
+    "sha256":  "D4C95F2C2D35E6B7ED4E70E365BA7F0EDBBAFBC8A3F2F0C3E7FADA1FBF1C8095",
+    "notes":  "Etiquettes de rayon raccourcies pour l\u0027imprimante Epson TM-T88V (page Imprimantes, case a cocher)",
+    "date":  "2026-12-24",
     "mandatory":  false
 }
