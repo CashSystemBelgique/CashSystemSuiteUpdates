@@ -1,8 +1,8 @@
 {
-  "version": "1.4.148",
-  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.148/CashSystem-Suite-Setup.exe",
-  "sha256": "C2B8C89DA1E3C80974E271BF386CD633F05E35C8F9B0E68EA4484568B54C9CA6",
-  "notes": "Rapports Z : détail des gains Lotto, des achats associés et du total réellement décaissé. Décaissements séparés des ventes.",
+  "version": "1.4.150",
+  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.150/CashSystem-Suite-Setup.exe",
+  "sha256": "7985FEC1874A386EF2654E8EF4BD2EECC8F2715C1882C7E9DAE615D752817F28",
+  "notes": "Fenêtres de caisse modernisées : espèces, carte, monnayeur, paiement mixte, décaissement, historique et ticket. Compatibilité SUNMI NT311.",
   "date": "2026-12-26",
   "mandatory": false
 }
