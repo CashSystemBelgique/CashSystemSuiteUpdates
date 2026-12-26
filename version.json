@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.147",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.147/CashSystem-Suite-Setup.exe",
-    "sha256":  "D4C95F2C2D35E6B7ED4E70E365BA7F0EDBBAFBC8A3F2F0C3E7FADA1FBF1C8095",
-    "notes":  "Etiquettes de rayon raccourcies pour l\u0027imprimante Epson TM-T88V (page Imprimantes, case a cocher)",
-    "date":  "2026-12-24",
-    "mandatory":  false
+  "version": "1.4.148",
+  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.148/CashSystem-Suite-Setup.exe",
+  "sha256": "C2B8C89DA1E3C80974E271BF386CD633F05E35C8F9B0E68EA4484568B54C9CA6",
+  "notes": "Rapports Z : détail des gains Lotto, des achats associés et du total réellement décaissé. Décaissements séparés des ventes.",
+  "date": "2026-12-26",
+  "mandatory": false
 }
