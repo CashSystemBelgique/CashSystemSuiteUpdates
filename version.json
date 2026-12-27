@@ -1,8 +1,8 @@
 {
-  "version": "1.4.150",
-  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.150/CashSystem-Suite-Setup.exe",
-  "sha256": "7985FEC1874A386EF2654E8EF4BD2EECC8F2715C1882C7E9DAE615D752817F28",
-  "notes": "Fenêtres de caisse modernisées : espèces, carte, monnayeur, paiement mixte, décaissement, historique et ticket. Compatibilité SUNMI NT311.",
-  "date": "2026-12-26",
+  "version": "1.4.151",
+  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.151/CashSystem-Suite-Setup.exe",
+  "sha256": "418F3684F3957AAF6D25C65BCA4B3F11C0ECC1F82A8F93CDBE5A5BB407E94A22",
+  "notes": "Paiement mixte CS50 et Worldline : reprise du solde après un refus carte, ardoise et restitution contrôlée des espèces.",
+  "date": "2026-12-27",
   "mandatory": false
 }
