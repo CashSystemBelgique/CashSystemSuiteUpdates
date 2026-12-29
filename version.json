@@ -1,8 +1,8 @@
 {
-  "version": "1.4.152",
-  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.152/CashSystem-Suite-Setup.exe",
-  "sha256": "23DF65A7F22EAEBF073563BA3454478BE778F799DA925B3BBD6A1A1B1008390C",
-  "notes": "Décaissement : nouveaux pictogrammes et couleurs facultatives par motif, modifiables et masquables.",
-  "date": "2026-12-27",
-  "mandatory": false
+    "version":  "1.4.153",
+    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.153/CashSystem-Suite-Setup.exe",
+    "sha256":  "01EC7C6D651041BDC9831C7B010041D987361E1C8932A112A8EB41D4405759EC",
+    "notes":  "Monnayeur : plus de bouton Tenter de resoudre pour un simple billet refuse.",
+    "date":  "2026-12-29",
+    "mandatory":  false
 }
