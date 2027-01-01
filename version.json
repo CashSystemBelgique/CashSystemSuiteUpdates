@@ -1,8 +1,8 @@
 {
-  "version": "1.4.154",
-  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.154/CashSystem-Suite-Setup.exe",
-  "sha256": "B79D0BFAD789696E0126E8C6DF3C4897FBC97522D3819232101C94ED6842C66B",
-  "notes": "Plan de salle : outils flottants, palette de sol et placement des comptoirs. Afficheur client optimise et diagnostic facultatif.",
+  "version": "1.4.155",
+  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.155/CashSystem-Suite-Setup.exe",
+  "sha256": "AF01E819CEF3D12E73677989008719A68097C63AAC03008875E5E0B5162ED3FD",
+  "notes": "Suivi de la version et de la connexion des écrans dans Caisses. Actualisation à distance depuis le poste principal lorsque l’écran est au repos.",
   "date": "2027-01-01",
   "mandatory": false
 }
