@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.153",
-    "url":  "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.153/CashSystem-Suite-Setup.exe",
-    "sha256":  "01EC7C6D651041BDC9831C7B010041D987361E1C8932A112A8EB41D4405759EC",
-    "notes":  "Monnayeur : plus de bouton Tenter de resoudre pour un simple billet refuse.",
-    "date":  "2026-12-29",
-    "mandatory":  false
+  "version": "1.4.154",
+  "url": "https://github.com/CashSystemBelgique/CashSystemSuiteUpdates/releases/download/v1.4.154/CashSystem-Suite-Setup.exe",
+  "sha256": "B79D0BFAD789696E0126E8C6DF3C4897FBC97522D3819232101C94ED6842C66B",
+  "notes": "Plan de salle : outils flottants, palette de sol et placement des comptoirs. Afficheur client optimise et diagnostic facultatif.",
+  "date": "2027-01-01",
+  "mandatory": false
 }
